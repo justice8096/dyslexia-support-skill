@@ -21,7 +21,8 @@
     "sbom": "npx @cyclonedx/cyclonedx-npm --output-file sbom.cdx.json --output-reproducible",
     "prepack": "npm run build",
     "build:cli": "tsx build.ts --format cli",
-    "build:root-canonical": "tsx build.ts --format root-canonical"
+    "build:root-canonical": "tsx build.ts --format root-canonical",
+    "build:directory": "tsx build-directory.ts"
   },
   "dependencies": {},
   "devDependencies": {
