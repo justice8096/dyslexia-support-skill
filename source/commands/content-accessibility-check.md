@@ -41,6 +41,7 @@ Audit digital content for dyslexia-friendly design and readability, with locale-
    - Search and bookmark features
    - Text-to-speech compatibility (semantic HTML)
    - User customization options (font, size, spacing, theme)
+   - No recalled or retyped codes: sign-in and verification steps accept paste, autofill, a password manager or a passkey (WCAG 2.2 success criterion 3.3.8, Accessible Authentication; recommended, not yet a legal floor)
    - WCAG 2.1 AA conformance as the legal floor for US public-sector / public-education content (ADA Title II rule) and for EU-market consumer content (EN 301 549 v3.2.1 under the European Accessibility Act); WCAG 2.2 AA as the recommended target (EN 301 549 v4.1.1, published September 2026, not yet cited in the Official Journal)
 
    **Media & Alternatives**

@@ -1,6 +1,6 @@
 ---
 name: gap-analysis
-description: Systematic gap identification across the dyslexia cognitive support ecosystem, spanning education, clinical practice, workplace, and consumer technology - with cross-linguistic / cross-jurisdictional analysis for US/FR/ES. Identifies 12 critical gaps including retroactive vs. proactive accessibility, absence of personalized accommodation engines, passive vs. interactive assistive tools, fragmented tool ecosystems, disconnected progress monitoring, assessment-to-instruction pipeline breakdowns, practitioner implementation support gaps, missing dyslexia-specific UX design standards, workplace accommodation gaps, clinical-educational framing gaps, plus four cross-linguistic gaps: cross-linguistic assessment tool availability (CTOPP-2/WRMT vs. PROLEC-R/BELEC/L2MA-2/Timé3 by language), fluency-first intervention programs for transparent orthographies (Spanish), EdTech locale-awareness (FR/ES default settings, normed readability, phonics sequences), and legal framework crosswalk for internationally mobile families with DYS children. Includes pre-built measures: Dyslexia-Friendly Content Audit Checklist, Dyslexia UX Heuristics (12 heuristics extending Nielsen's 10), Cognitive Prosthetics Maturity Model, and cross-linguistic comparison matrix.
+description: "Systematic gap identification across the dyslexia cognitive support ecosystem, spanning education, clinical practice, workplace, and consumer technology - with cross-linguistic / cross-jurisdictional analysis for US/FR/ES. Identifies 12 critical gaps including retroactive vs. proactive accessibility, absence of personalized accommodation engines, passive vs. interactive assistive tools, fragmented tool ecosystems, disconnected progress monitoring, assessment-to-instruction pipeline breakdowns, practitioner implementation support gaps, missing dyslexia-specific UX design standards, workplace accommodation gaps, clinical-educational framing gaps, plus four cross-linguistic gaps: cross-linguistic assessment tool availability (CTOPP-2/WRMT vs. PROLEC-R/BELEC/L2MA-2/Timé3 by language), fluency-first intervention programs for transparent orthographies (Spanish), EdTech locale-awareness (FR/ES default settings, normed readability, phonics sequences), and legal framework crosswalk for internationally mobile families with DYS children. Includes pre-built measures: Dyslexia-Friendly Content Audit Checklist, Dyslexia UX Heuristics (12 heuristics extending Nielsen's 10), Cognitive Prosthetics Maturity Model, and cross-linguistic comparison matrix."
 ---
 # Dyslexia Gap Analysis & Measure Creation Skill
 
@@ -48,6 +48,9 @@ Trigger this skill when the user mentions:
 ### Gap 3: Passive vs. Interactive Assistive Tools
 **Problem:** Most tools are passive (read-aloud, spell-check) rather than interactive teaching tools.
 **Opportunity:** Real-time coaching, phonological cues, morphological breakdowns, fluency pacing.
+**Evidence caution (2026-12):** Mark AI coaching features as proposed until tested.
+- A 2025 systematic review of AI-based interventions for learning disabilities found promising results, a high risk of bias, and a risk of cognitive offloading (Paglialunga & Melogno, 2025, https://doi.org/10.3390/brainsci15080806; abstract-level).
+- An interactive tool should teach: it models, guides practice and gives corrective feedback. In a 2025 synthesis of math interventions, game-based programs without instructional strategies showed no significant effect (Akther et al., 2025, https://doi.org/10.1177/09388982251321538). That finding is from math, not reading; treat it as a design question to test, not a result.
 **Potential Measures to Create:**
 - Interactive Assistive Tool Maturity Model
 - Real-Time Support Feature Taxonomy
@@ -313,6 +316,7 @@ A checklist developers can use to evaluate whether digital content is accessible
 - Be transparent that new measures need validation — mark them as "proposed" until tested.
 - Encourage user testing with people who have dyslexia at every stage.
 - Consider intersectionality: many people with dyslexia also have dyscalculia, dysgraphia, or ADHD.
+- Treat each co-occurring condition as its own design target. Support for one is not assumed to help another (van Bergen et al., 2025).
 - Prioritize practical utility over theoretical completeness.
 - Output in formats developers can directly integrate (JSON schemas, API specs, checklists).
 

@@ -81,6 +81,9 @@ What changed from 2002, and what it means for audits:
 - **Morphology** is named alongside phonology; a phonological deficit is no longer a required gate.
 - **Persistence despite effective peer-level instruction** is the operative criterion, which aligns the definition with RTI/MTSS data and with IDEA's exclusion of lack of appropriate instruction.
 - ADHD, developmental language disorder and dyscalculia are explicitly distinct conditions, not part of the definition; document them as comorbidities.
+  - Screen for each condition; do not assume one from another. A child with one of ADHD, dyslexia or dyscalculia is about 2 to 3 times more likely to have a second. Yet about 3 in 4 affected children have only one (van Bergen et al., 2025, https://doi.org/10.1177/09567976241293999).
+  - The overlap comes from shared genetic risk, not from one condition causing another. Give each condition its own goals and supports.
+  - A 2025 review argues for a dimensional, functional description of the dyslexia and dyscalculia overlap, in place of two separate labels (Starling-Alves et al., 2025, https://doi.org/10.1016/j.dcn.2025.101510; abstract-level).
 - Psychological well-being and employment are named consequences, which supports lifespan and workplace accommodation as part of the clinical picture rather than an extension of it.
 
 **Clinical Diagnostic Instruments (Adult)**

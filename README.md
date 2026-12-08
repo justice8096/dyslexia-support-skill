@@ -154,6 +154,14 @@ dyslexia-support-skill/
 └── .github/workflows/ci.yml # CI pipeline (Node 18/20/22)
 ```
 
+## Data and Privacy
+
+This plugin is a set of instructions for Claude. It has no server and it runs no code.
+
+- The plugin does not collect, store or send any data.
+- Claude reads and writes only the files you point it at. Student or employee details in those files stay in your own files and in your Claude conversation.
+- Your Claude conversation is covered by Anthropic's privacy policy: https://www.anthropic.com/legal/privacy
+
 ## Disclaimer
 
 Generated documents (IEPs, 504 plans, ADA accommodation letters, evaluation summaries, clinical summaries) are professional-quality templates that **require review and approval by qualified professionals**. They are starting points — not substitutes for licensed educators, psychologists, disability attorneys, HR professionals, or medical providers. Clinical diagnosis of dyslexia requires a licensed professional.
