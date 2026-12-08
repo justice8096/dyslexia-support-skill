@@ -15,6 +15,24 @@ All four drivers affect admissibility / persuasive weight of downstream artifact
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-08
+
+### Added `[authority]`
+- Comorbidity guidance from a 2025 twin study: screen for each condition, plan each separately, and track spelling when reading improves (van Bergen et al., 2025). In standards-compliance, remediation-strategies and gap-analysis.
+- Reading anxiety noted as its own target in remediation-strategies (Alves Vieira et al., 2026; abstract-level).
+- Evidence caution on AI-based and game-based tools in gap-analysis (Paglialunga & Melogno, 2025; Akther et al., 2025).
+- content-accessibility-check: a check that sign-in and verification steps need no recalled or retyped codes (WCAG 2.2, 3.3.8; recommended, not a legal floor).
+- docs/research/research-update-2026-12-08.md records the cross-disorder findings and their evidence level.
+
+### Added `[structural]`
+- Directory edition: the build cuts each `allowed-tools` list to Read, Grep, Glob and LS, and the gate fails on any other entry. The plugin directory refuses other entries from a publisher that is not a Verified organization. The full edition in this repository is unchanged.
+- Directory gate: fails on an unquoted front matter description that holds a colon or a hash.
+- README: a Data and Privacy section.
+
+### Fixed `[defect]`
+- Every skill and command description in the YAML front matter is now double-quoted. All eight held a colon followed by a space, which a strict YAML parser rejects.
+- The generated MCP server package asks for zod ^4.6.7 (advisory GHSA-mrhx-c7xc-m3w5; no 3.x release has the fix).
+
 ## [1.4.4] - 2026-10-11
 
 ### Changed `[voice]`

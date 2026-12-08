@@ -1,6 +1,6 @@
 {
   "name": "dyslexia-support-skill",
-  "version": "1.4.4",
+  "version": "1.5.0",
   "description": "Multi-format distribution system for dyslexia cognitive accommodation across K-12, higher education, workplace, and adult contexts",
   "license": "CC0-1.0",
   "author": "Justice",
@@ -21,7 +21,8 @@
     "sbom": "npx @cyclonedx/cyclonedx-npm --output-file sbom.cdx.json --output-reproducible",
     "prepack": "npm run build",
     "build:cli": "tsx build.ts --format cli",
-    "build:root-canonical": "tsx build.ts --format root-canonical"
+    "build:root-canonical": "tsx build.ts --format root-canonical",
+    "build:directory": "tsx build-directory.ts"
   },
   "dependencies": {},
   "devDependencies": {
