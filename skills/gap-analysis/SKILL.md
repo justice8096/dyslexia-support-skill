@@ -49,8 +49,8 @@ Trigger this skill when the user mentions:
 **Problem:** Most tools are passive (read-aloud, spell-check) rather than interactive teaching tools.
 **Opportunity:** Real-time coaching, phonological cues, morphological breakdowns, fluency pacing.
 **Evidence caution (2026-12):** Mark AI coaching features as proposed until tested.
-- A 2025 systematic review of AI-based interventions for learning disabilities found promising results, a high risk of bias, and a risk of cognitive offloading (Paglialunga & Melogno, 2025, https://doi.org/10.3390/brainsci15080806; abstract-level).
-- An interactive tool should teach: it models, guides practice and gives corrective feedback. In a 2025 synthesis of math interventions, game-based programs without instructional strategies showed no significant effect (Akther et al., 2025, https://doi.org/10.1177/09388982251321538). That finding is from math, not reading; treat it as a design question to test, not a result.
+- A 2025 systematic review looked at AI-based interventions for learning disabilities (Paglialunga & Melogno, 2025, https://doi.org/10.3390/brainsci15080806; abstract-level). It found promising results, a high risk of bias, and a risk of cognitive offloading.
+- An interactive tool should teach: it models, guides practice and gives corrective feedback. A 2025 synthesis of math interventions tested this (Akther et al., 2025, https://doi.org/10.1177/09388982251321538). Game-based programs without instructional strategies showed no significant effect. That finding is from math, not reading; treat it as a design question to test, not a result.
 **Potential Measures to Create:**
 - Interactive Assistive Tool Maturity Model
 - Real-Time Support Feature Taxonomy
